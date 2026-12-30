@@ -4,6 +4,8 @@
 
 Turn your own AI assistant from a reactive chatbot into a proactive personal executive assistant. A free, portable prompting guide created by Lerong Chen.
 
+**Live website:** [AI EA Starter Kit](https://stalwart-cendol-78d565.netlify.app)
+
 ## Get started
 
 1. Download [AI_EA_Starter_Kit.txt](AI_EA_Starter_Kit.txt) and upload it to your preferred AI assistant, or open index.html locally and copy the setup prompt.
@@ -18,6 +20,12 @@ Turn your own AI assistant from a reactive chatbot into a proactive personal exe
 - Proactive daily check-ins and weekly or monthly reviews, where supported
 - An intentional learning and information routine
 - A consistent planning aesthetic and portable progress summary
+
+## Optional: Try Muse
+
+I recommend Muse for proactive daily interactions, but the starter kit works with whichever AI assistant suits you.
+
+Join at [muse.ai/join](https://muse.ai/join) and redeem my referral code **QUFVJ4** in Settings within 48 hours of joining. We both get 1 billion Muse tokens.
 
 ## Privacy and compatibility
 
